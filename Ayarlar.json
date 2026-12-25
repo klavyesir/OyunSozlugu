@@ -1,0 +1,23 @@
+﻿{
+    "ToggleSounds":  true,
+    "SourceUrl":  "",
+    "FontStyle":  1,
+    "Online":  true,
+    "AutoFont":  true,
+    "AutoColors":  true,
+    "Key":  84,
+    "Hover":  true,
+    "Remember":  true,
+    "BoxColor":  -15459548,
+    "SourceLanguage":  "auto",
+    "FontFamily":  "Segoe UI",
+    "Scale":  100,
+    "Modifiers":  3,
+    "Placement":  "Replace",
+    "ScanMode":  "Auto",
+    "FontSize":  12.75,
+    "ToggleKey":  119,
+    "TextColor":  -3906,
+    "TargetLanguage":  "tr",
+    "Profile":  "Esoteric Ebb"
+}

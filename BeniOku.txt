@@ -1,0 +1,90 @@
+﻿OYUN SÖZLÜĞÜ 5.1 | WINDOWS
+
+HIZ VE BOYUT
+Metin tanıma daha küçük bir alanda başlar. Paragraf tarama sınırına ulaşırsa alan otomatik genişletilir. Küçük yazıları ikinci defa okumak gerekirse önce ilgili bölge büyütülür. Font ve satır ölçümleri oturum içinde bellekte tutulur. Ayrı başlık ve açıklamalar aynı anda çevrilir; aynı bölüm farklı ekranlarda tekrar görünürse daha önceki sonuç kullanılabilir. Sabit tarama yenileme aralığı yaklaşık 300–650 ms, OCR ve servis yanıt süresi buna eklenebilir.
+Yüzde 100, orijinal alana sığacak normal font boyutudur. Yüzde 60–200 arası ayar hem yerine yazma hem altta gösterme seçeneklerinde gerçek çizilen yazıyı değiştirir. Yüzde 100 üstünde yerine yazma alanı da büyür; bu nedenle yakın oyun elemanlarının bir kısmı geçici örtülebilir. Ctrl + PgUp / PgDn kısayolları anında 10 puan artırır/azaltır. Ekran kenarı alanı sınırlayabilir.
+
+
+YAZI TİPİ VE YERLEŞİM
+Oyun yazı tipi ve boyutu seçeneği, ön plandaki oyunun işlem adını ve OCR satırının ölçülerini kullanır. Esoteric Ebb fontu yalnızca o oyun algılanırsa devreye girer. Car Flipper için Windows üzerindeki Bahnschrift ve diğer düz yazı tipleri arasından kaynak satırın oranlarına yakın olan seçilir. Car Flipper profili de listeye eklendi. Oyun tarafından paketlenen asıl font kesin olarak tanınamayabilir.
+Farklı boyuttaki bitişik başlık ve açıklamalar uygun durumlarda ayrı alanlara bölünür. Üstüne kapat modunda yüzde 100 boyutta her alan kaynak yazının sınırlarında tutulur. Yüzdeyi artırdığında alan da kontrollü büyür. Yüzde ayarı ve Ctrl + PgUp / PgDn korunmuştur. Esoteric Ebb ve diğer RPG diyaloglarında cümle birleştirme davranışı korunur.
+
+
+İMLEÇSİZ OYUNLAR
+Tarama modu varsayılan olarak Otomatik seçilidir. Windows imleci görünürken fareye, gizliyken ön plandaki oyun penceresinin merkezine bakılır. Bazı oyunlar Windows'a imleci gizli göstermeyebilir; o durumda Nişangâh / ekran merkezi seç.
+Nişangâh modu, ekran merkezine yakın yazıyı imleç hareketi beklemeden düzenli aralıklarla tarar. Altyazı modu ekranın alt orta bölümünü, Sağ panel modu sağ orta bölümü hedefler. Fare imleci seçeneği eski çalışma biçimini korur. Ctrl + Alt + T (ya da seçtiğin tarama kısayolu) aktif tarama modunda anında bir tarama başlatır. F8 (ya da seçtiğin açma kapama tuşu) otomatik taramayı açıp kapatır.
+Sabit tarama, kaynak metni tekrar okuyabilmek için çeviri katmanını kısa süre gizleyebilir. Yenileme sıklığı OCR ve internet süresine bağlıdır.
+Car Flipper gibi ilk şahıs oyunlarında Otomatik ya da Nişangâh modunu kullan. Ekranın tamamını kaplayan kenarlıksız pencere modu önerilir. Gerçek özel tam ekran modunda Windows ekran yakalama veya çeviri katmanı görünmeyebilir. Program oyun belleğine erişmez veya oyun ayarlarını değiştirmez.
+
+
+DİL SEÇİMİ
+Varsayılan İngilizce kaynak OCR ve Türkçe hedef kullanılır. Çeviri servisi kaynak dili otomatik algılar. Kaynak / OCR listesinden metnin yazıldığı dili, Hedef listesinden çıktı dilini seç. Otomatik (Latin) seçeneği öncelikle İngilizce OCR kullanır. Japonca, Korece, Çince, Rusça gibi diller için ilgili Windows OCR dil paketini kur ve kaynak olarak seç. Yüklü olmayan OCR dilini seçersen program uyarı verir.
+İngilizce-Türkçe oyun sözlükleri ve Kelimelerim bu dil çiftinde etkin kalır. Diğer dil çiftleri internetle tam metin çevirisi kullanır.
+Hedef dilde algılanan metin yeniden çevrilmez. Bir önceki çeviri penceresi ile eşleşen metin de atlanır. V4.7 bellek kayıtları eski algoritmaya ait olduğu için V4.8 tarafından kullanılmaz.
+
+
+YENİ SÜRÜM
+Eski klasördeki Kelimelerim.txt, Ayarlar.json ve varsa IceAktarilanlar.txt dosyalarını yeni klasöre kopyalayabilirsin. Windows ile başlat açıksa eski sürümde kapatıp yeni sürümde yeniden aç.
+Wisdom gibi beceri başlıkları diyalogla birlikte okunduğunda sözlükteki karşılığı kullanılır. Kelimelerim her zaman önceliklidir.
+Çevirileri sonraki açılışlar için hatırla seçeneği başlangıçta kapalıdır. Açıldığında çeviriler Windows kullanıcı hesabına bağlı şifrelemeyle CeviriBellek.dat içinde saklanır. Açılışta son 1500 kayıt yüklenir. Seçeneği kapatmak kayıtları silmez. Silmek için Belleği temizle düğmesini kullan. Ekran görüntüleri diske kaydedilmez.
+Her açılışta program klasöründeki Sozluk-*.txt dosyaları ve Kelimelerim.txt yeniden okunur. Örneğin Sozluk-RPG.txt içine her satıra bir İngilizce = Türkçe karşılık yazabilirsin. UTF-8 kullan.
+İsteğe bağlı internet güncellemesi için Sözlük ekle > Açılışta sözlük güncelle menüsüne güvendiğin doğrudan HTTPS metin dosyası adresini gir. Adres Ayarlar.json içinde saklanır. Gizli anahtar içeren adres kullanma. Kaynak en fazla 512 KB ve 5000 terim olabilir. Yönlendirmeler desteklenmez. Hazır çevrim içi kaynak tanımlı değildir. Bağlantı kesilirse son geçerli liste korunur. Kaynağı kaldırarak çevrim içi güncellemeyi kapatabilirsin.
+
+Açık olan eski Oyun Sözlüğü penceresini kapat. ZIP’i yeni bir klasöre tamamen çıkart ve Baslat.exe dosyasına çift tıkla. Pencereyi küçültünce araç saat yanındaki sistem tepsisine geçer. Tepsi simgesine çift tıklayarak ayarları açabilir, pencereyi X ile veya tepsi menüsündeki Çıkış ile kapatabilirsin. Oyun profilini seç. Oyunu kenarlıksız pencere modunda aç ve okunacak metnin üzerinde fareyi kısa süre beklet. Varsayılan manuel tarama kısayolu Ctrl + Alt + T’dir.
+
+Windows OCR, imlecin yakınındaki satırı ve ona bitişik satırları birlikte okur. Numaralı seçim listelerinde her seçeneğin varsa alt satıra taşan devamı birleştirilir. Liste tek istekle çevrilir ve numaralar kendi satırlarında gösterilir. Normal büyüklükteki yazı doğrudan okunur; küçük yazı gerektiğinde büyütülerek yeniden taranır. En son okunan metni ayarlar penceresinde görebilirsin. Tam çeviri metnin altında, alan yetmezse üstünde görünür. Manuel tarama sonucu yaklaşık 9,5 saniye görünür. Otomatik çeviri, imleç metin bloğundan ayrılana kadar kalır.
+
+KURULU OYUNLAR
+Oyunları tara düğmesi Steam (ek oyun kütüphaneleri dahil), Epic Games ve GOG kurulumlarını listeler. Oyunu seçip Yerel fontları tara düğmesine basarak açık font dosyalarını ve desteklenen Unity varlıklarından bulunan font adlarını görebilirsin. Paketlenmiş fontların tamamı tanınmayabilir.
+
+İnternette ara düğmesi Steam oyunlarının mağazadaki dil listesini ve seçili oyun için GitHub topluluk çevirilerini kontrol eder. Bağlantılar bölümünden mağaza, topluluk projeleri ve web’de oyun fontu aramasını açabilirsin. Araç yama dosyası indirmez ve oyunlara değişiklik yapmaz. Yama sürüm uyumluluğu ilgili yayın sayfasındadır.
+
+
+OTOMATİK TARAMA
+F8, otomatik taramayı açıp kapatır. Ayarlardaki Aç/kapat düğmesine tıklayıp F1–F11 arasından başka bir tek tuş seçebilirsin. Manuel tarama kısayolu ayrıca çalışır.
+
+SEÇENEKLER VE BOYUT
+Çeviri metnin üstündeyken ilk tıklama oyundaki asıl seçeneğe gider. Kutu, imlecin altındaki seçenek değişirken kısa süre gizlenir ve ekrandaki yeni yazı taranır.
+Seçeneklerin üzerinde gezinirken aracın gösterdiği vurgu rengi oyundan yeniden örneklenir. CONTINUE düğmesi bulunan kartlarda imleç düğmenin üzerindeyken de üstteki diyalog aranır.
+Ctrl + PgUp ile çeviriyi büyüt, Ctrl + PgDn ile küçült. Ayarlardaki Çeviri boyutu alanında yüzde 60–200 arasında değer seçebilirsin.
+Renkleri oyundan al seçiliyken aynı satırdaki farklı renkler de örneklenir. Örneğin renkli beceri adı ve devamındaki gri yazı ayrılır. Çeviri servisi renkli parçaların eşleşmesini koruyamazsa tüm metin normal şekilde çevrilir.
+
+Açma ve kapama sesi seçeneği, otomatik taramanın durumunu değiştirdiğinde kısa Windows tıklama sesleri çalar. Windows ile başlat seçeneği, kullanıcı oturumu açıldığında uygulamayı simge durumunda başlatır. Seçenek başlangıçta kapalıdır.
+
+ÇEVİRİ GÖRÜNÜMÜ
+Metnin altında göster: Çeviriyi ayrı bir kutuda gösterir. Aşağıda yer yoksa ve yukarıda yer varsa kutu metnin üst tarafında açılır.
+Orijinal yazının üstünü kapat: Çeviriyi orijinal yazının üzerine yerleştirir. Fare uzaklaştığında orijinal yazı tekrar görünür.
+Oyun fontunu ve boyutunu kullan: Kaynak satırın boyutu ölçülür. Esoteric Ebb varsayılan Steam konumunda kuruluysa Averia Serif Libre yerel oyun dosyasından bu oturum için yüklenir. Diğer kurulumlarda uygun bir Windows fontu kullanılır. Yazı tipi seç düğmesiyle Windows fontlarından birini, boyutunu ve stilini seçebilirsin.
+Renkleri oyundan al: Yazı ve arka plan renkleri, seçim listesinde her seçenek için ayrı örneklenir. Yazı rengi ve Zemin rengi düğmeleriyle renkleri elle seçebilirsin. Görünüm ayarları Ayarlar.json dosyasına kaydedilir.
+
+Tam metin çevirisi internet gerektirir. Bu seçenek açıkken yerelde eşleşmeyen OCR metni, Google çeviri servisine gönderilir. Ekran görüntüsü gönderilmez. Varsayılan olarak çeviriler yalnızca oturum boyunca bellekte tutulur. Servis erişilemezse tam metin için hata mesajı gösterilir; bu durumda diyalogdan tek tek sözlük kelimeleri gösterilmez. Çevrimdışı kullanım için internetle tam metin çevirisi seçeneğini kapatabilirsin.
+
+Mevcut ayarlarını ve terimlerini taşımak istersen eski klasördeki Ayarlar.json, Kelimelerim.txt ve varsa IceAktarilanlar.txt dosyalarını yeni klasöre kopyala.
+
+KENDİ KELİMELERİN
+Kişisel karşılıklar cümle, paragraf ve seçeneklerin içindeki kelimelere de uygulanır. Örneğin Constitution = Bony yazarsan, Constitution geçtiği yerde Bony olarak kalır. Kaydedilen karşılığın yazımı ve büyük/küçük harfleri korunur. Birden fazla sözcüklü karşılıklar da ekleyebilirsin. Kaydettiğin değişiklik sonraki taramada kullanılır.
+Kelimelerim düğmesine tıkla, her satıra İngilizce = Türkçe yaz ve kaydet:
+Strength = Güç
+Questing Tree = Görev Ağacı
+Ready = Hazır
+Kayıt Baslat.cmd ile aynı klasördeki Kelimelerim.txt dosyasına yazılır. Eski Sozluk.json dosyana eklediğin kişisel karşılıkları buraya taşıyabilirsin. Kısayol ve profil Ayarlar.json dosyasına kaydedilir. Kendi terimlerinin önceliği vardır.
+
+ESOTERIC EBB TÜRKÇE YAMASI
+KRANYEN'in topluluk çevirisi: https://www.nexusmods.com/esotericebb/mods/40
+Kaynak ve sürümler: https://github.com/KRANYEN/EsotericEbb-Turkce-Yama
+Yamanın sayfasındaki 1.3 localization uyumluluğunu kontrol et. Yama bu ZIP'e dahil değildir. Elindeki İngilizce ve Türkçe CSV klasörlerini Sözlük ekle → Esoteric Ebb yerel yamasından terim al menüsünde sırayla seç. Araç aynı dosya adı ve anahtarı paylaşan kısa etiketleri eşleştirir, içe aktarılanları kendi klasöründeki IceAktarilanlar.txt dosyasına yazar ve oyuna dokunmaz.
+
+ÇEVRİMDIŞI SÖZLÜKLER
+FreeDict English → Turkish: https://freedict.org/downloads/
+WikDict English → Turkish: https://www.wikdict.com/en-tr/
+WikDict StarDict indirmeleri: https://www.wikdict.com/page/download
+StarDict paketini çıkart. Sözlük ekle → StarDict (.ifo) aç seçeneğini kullan. .ifo, .idx ve .dict veya .dict.dz aynı klasörde olmalı. Bu sürüm m, g veya h tek metin türü ile 32 bit dizini okur. Sözlük oturum boyunca, oyun sözlüğünde olmayan tek kelimelerde devreye girer.
+
+KAYNAKLAR
+Esoteric Ebb oyun ve topluluk sayfaları: https://store.steampowered.com/app/2057760/Esoteric_Ebb/
+Baldur’s Gate 3 kabiliyetler, sınıflar ve büyüler: https://bg3.wiki/wiki/Skill
+Zero Parades becerileri: https://zeroparadesdb.com/skills
+Hazır karşılıklar oyun bağlamı için hazırlanan sözlük tercihleridir. Resmî çevirilerle farklılık gösterebilir.
+
+WINDOWS OCR
+OCR bileşeni eksikse Windows Ayarları > Saat ve dil > Dil ve bölge altında İngilizce (Birleşik Devletler) diline ait Optik karakter tanıma özelliğini yükle.
